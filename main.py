@@ -83,4 +83,4 @@ axes[2].legend(title="Diagnosis")
 plt.tight_layout()
 plt.show()
 
-print("\nTASK 1 COMPLETED SUCCESSFULLY!")
+print("\nTASK 1 COMPLETED SUCCESSFULLY.")
